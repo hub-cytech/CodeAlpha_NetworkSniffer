@@ -4,6 +4,8 @@
 .LSOverride
 
 # Environnements virtuels Python (Task 1)
+.venv_mac/
+venv_kali/
 venv/
 env/
 __pycache__/
